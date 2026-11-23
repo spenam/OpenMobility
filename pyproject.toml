@@ -9,7 +9,7 @@ description = "CPU-first open urban mobility intelligence for Paris"
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-authors = [{ name = "OpenMobility contributors" }]
+authors = [{ name = "Santiago Pena Martinez" }]
 dependencies = [
   "requests>=2.32,<3",
   "polars>=1.20,<2",
